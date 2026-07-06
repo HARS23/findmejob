@@ -43,6 +43,10 @@ status.txt
 status2.txt
 {,+
 
+# Markdown files that are local notes or planning artifacts
+*.md
+!README.md
+
 # Temporary files
 tmp/
 temp/
