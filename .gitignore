@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+**/.env
+.env.local
+.env.*.local
+
+# Build outputs
+build/
+dist/
+coverage/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local project artifacts
+.claude/
+.claude-flow/
+.swarm/
+ruvector.db
+*.sqlite
+*.db
+*.log
+j.id
+status.txt
+status2.txt
+{,+
+
+# Temporary files
+tmp/
+temp/

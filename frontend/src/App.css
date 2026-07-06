@@ -1,0 +1,110 @@
+/* CSS Variables for Light and Dark Themes */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --accent-color: #61dafb;
+  --border-color: #e0e0e0;
+  --header-bg: #282c34;
+  --header-text: #ffffff;
+  --header-link: #61dafb;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #121212;
+  --bg-secondary: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --accent-color: #bb86fc;
+  --border-color: #333333;
+  --header-bg: #1a1a1a;
+  --header-text: #ffffff;
+  --header-link: #bb86fc;
+}
+
+/* Base Styles */
+.App {
+  text-align: center;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  padding: 20px;
+}
+
+.App-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 2rem;
+}
+
+.App-header nav {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+}
+
+.App-header nav a {
+  color: var(--header-link);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.App-header nav a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.theme-toggle {
+  margin-top: 15px;
+}
+
+.theme-toggle button {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.theme-toggle button:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-primary);
+  border-color: var(--accent-color);
+}
+
+.main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: calc(100vh - 160px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .App-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .App-header nav {
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .theme-toggle {
+    margin-top: 20px;
+  }
+}
